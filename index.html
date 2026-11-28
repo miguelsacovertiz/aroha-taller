@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AROHA · Programa Transformacional para Adultos</title>
+<meta name="description" content="Programa Transformacional de AROHA en Arequipa: Taller Básico, Entrenamiento Avanzado, Programa de Liderazgo y Graduación. Próximo Taller Básico: sábado 9 y domingo 10 de enero de 2027.">
+<meta name="theme-color" content="#0D4A44">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#0D4A44; --teal:#1A7A6E; --teal2:#2C665D; --logo:#3FAE9F;
+  --menta:#EAF6EF; --menta2:#CDEEE5; --menta3:#DFF0EA; --claro:#F6FBF8; --tinta:#1C4A45;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;color:var(--tinta);background:var(--claro);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.cont{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal)}
+h1,h2,h3{color:var(--verde);line-height:1.15;font-weight:800}
+h2{font-size:32px;margin:8px 0 16px}
+h3{font-size:24px}
+.lead{font-size:20px}
+.suave{color:var(--teal2)}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:18px;text-decoration:none;border-radius:12px;padding:15px 26px;transition:transform .15s ease,background .2s ease}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:0 0 22px}
+.btn-claro{background:var(--menta2);color:var(--verde)}
+.btn-oscuro{background:var(--verde);color:#fff}
+.btn-linea{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn-linea-v{border:2px solid var(--teal);color:var(--teal)}
+
+/* portada */
+.hero{background:var(--verde);color:#fff;display:flex;flex-direction:column}
+.hero-foto{position:relative;height:300px;overflow:hidden}
+.hero-foto img{width:100%;height:100%;object-fit:cover}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,74,68,0) 55%,#0D4A44 100%)}
+.hero-texto{width:100%;max-width:1080px;margin:0 auto;padding:6px 20px 48px}
+.marca{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.logo{width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--menta2);overflow:hidden;flex:0 0 56px;display:flex;align-items:center;justify-content:center}
+.logo img{width:46px;height:46px;object-fit:contain}
+.marca p{font-size:13px;font-weight:700;letter-spacing:1.5px;line-height:1.35;color:var(--menta2)}
+.hero .eyebrow{color:#8FDCC8}
+.hero h1{color:#fff;font-size:40px;margin:8px 0 14px;letter-spacing:-.5px}
+.hero h1 .resalta{color:#8FDCC8}
+.hero .lead{color:#F3FBF8;max-width:620px}
+.fecha{display:inline-flex;flex-direction:column;margin:24px 0;background:var(--menta2);color:var(--verde);border-radius:12px;padding:12px 18px}
+.fecha b{font-size:13px;letter-spacing:2px;color:var(--teal)}
+.fecha span{font-size:19px;font-weight:800}
+.botones{display:flex;flex-wrap:wrap;gap:12px}
+
+/* charla */
+.charla{background:var(--menta3);padding:34px 0;border-bottom:1px solid var(--menta2)}
+.charla .frase{font-size:22px;font-weight:700;color:var(--verde);line-height:1.35;margin:6px 0}
+
+/* ruta */
+.ruta{display:grid;gap:14px;margin-top:26px}
+.etapa{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--menta2);border-radius:16px;padding:12px;text-decoration:none}
+.etapa img{width:92px;height:92px;border-radius:12px;object-fit:cover;flex:0 0 92px}
+.etapa .n{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--teal)}
+.etapa h3{font-size:20px}
+.etapa p{font-size:16px;color:var(--teal2);line-height:1.4}
+.etapa.destacada{background:var(--verde);border-color:var(--verde)}
+.etapa.destacada h3{color:#fff}
+.etapa.destacada .n{color:var(--menta2)}
+.etapa.destacada p{color:#E6F5F0}
+
+/* bloques de etapa */
+.bloque{display:grid;gap:28px}
+.etiqueta{display:inline-block;font-size:13px;font-weight:700;letter-spacing:2px;color:#fff;background:var(--teal);border-radius:6px;padding:4px 10px}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fotos img{width:100%;height:170px;object-fit:cover;border-radius:14px}
+.fotos img.ancha{grid-column:1 / -1;height:230px}
+.lista{list-style:none;display:grid;gap:10px;margin-top:16px}
+.lista li{padding-left:32px;position:relative}
+.lista li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.datos{display:grid;gap:12px;margin-top:20px}
+.dato{background:#fff;border:1px solid var(--menta2);border-radius:14px;padding:16px 18px}
+.dato b{display:block;font-size:13px;letter-spacing:2px;color:var(--teal);margin-bottom:2px}
+.fondo-menta{background:var(--menta)}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.areas span{background:#fff;border:1px solid var(--menta2);border-radius:999px;padding:6px 14px;font-weight:600;font-size:16px}
+.talleres{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.talleres div{background:var(--menta3);border-radius:12px;padding:12px 14px;font-weight:700;color:var(--verde);font-size:17px;line-height:1.3}
+
+/* oscuro */
+.oscuro{background:var(--verde);color:#E6F5F0;position:relative;overflow:hidden}
+.oscuro h2,.oscuro h3{color:#fff}
+.oscuro .eyebrow{color:var(--menta2)}
+.koru{position:absolute;right:-160px;bottom:-160px;width:480px;height:480px;opacity:.08;pointer-events:none}
+
+/* galería */
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+.galeria img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+
+/* quiénes */
+.equipo{display:flex;gap:22px;margin:22px 0;flex-wrap:wrap}
+.persona{display:flex;align-items:center;gap:14px}
+.persona img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:4px solid var(--menta2)}
+.persona b{display:block;font-size:19px;color:var(--verde)}
+.persona span{font-size:15px;color:var(--teal2)}
+.cita{font-size:21px;font-weight:600;line-height:1.45;color:var(--verde);border-left:4px solid var(--logo);padding-left:16px;margin-top:18px}
+
+/* preguntas */
+details{background:#fff;border:1px solid var(--menta2);border-radius:14px;margin-top:10px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px 50px 16px 18px;font-weight:700;color:var(--verde);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--teal)}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 16px}
+
+/* cierre */
+.cierre{text-align:center}
+.cierre .lead{max-width:640px;margin:0 auto 24px}
+.redes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px}
+.red{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;font-size:16px;color:#fff;border:2px solid rgba(255,255,255,.5);border-radius:10px;padding:9px 16px}
+.tel{margin-top:20px;color:var(--menta2)}
+.tel a{font-weight:700;text-decoration:none;color:#fff}
+footer{background:#093A35;color:var(--menta2);text-align:center;font-size:14px;padding:20px}
+
+@media (min-width:820px){
+  section{padding:88px 0}
+  h2{font-size:40px}
+  .hero{flex-direction:row-reverse;min-height:640px}
+  .hero-foto{flex:0 0 46%;height:auto}
+  .hero-foto::after{background:linear-gradient(90deg,#0D4A44 0%,rgba(13,74,68,0) 28%)}
+  .hero-texto{flex:1;align-self:center;max-width:none;margin:0;padding:56px 48px 64px max(20px,calc((100vw - 1080px) / 2))}
+  .hero h1{font-size:54px}
+  .ruta{grid-template-columns:repeat(4,1fr)}
+  .etapa{flex-direction:column;align-items:flex-start;padding:14px}
+  .etapa img{width:100%;height:150px;flex:none}
+  .bloque{grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .bloque.inv>.fotos{order:2}
+  .fotos img{height:200px}
+  .fotos img.ancha{height:280px}
+  .datos{grid-template-columns:1fr 1fr}
+  .galeria{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-foto"><img src="img/hero.jpeg" alt="Participantes de AROHA celebrando al final de un taller"></div>
+  <div class="hero-texto">
+    <div class="marca">
+      <div class="logo"><img src="img/logo.jpg" alt="Logo de AROHA"></div>
+      <p>AROHA<br>Escuela de Desarrollo Personal y Liderazgo</p>
+    </div>
+    <p class="eyebrow">Programa Transformacional para Adultos</p>
+    <h1>Reconecta con tu esencia y <span class="resalta">lidera tu vida con propósito</span></h1>
+    <p class="lead">Un camino vivencial, en grupo y con coaches certificados, para romper los patrones que te limitan. Empieza con el Taller Básico.</p>
+    <div class="fecha"><b>PRÓXIMO TALLER BÁSICO</b><span>Sábado 9 y domingo 10 de enero de 2027 · Arequipa</span></div>
+    <div class="botones">
+      <a class="btn btn-claro" href="https://wa.me/51989812579?text=Hola%2C%20los%20conoc%C3%AD%20en%20la%20feria%20del%20Colegio%20Sant%C3%ADsimo%20Salvador%20y%20quiero%20informaci%C3%B3n%20del%20Taller%20B%C3%A1sico%20de%20AROHA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Quiero información</a>
+      <a class="btn btn-linea" href="#programa">Ver el programa</a>
+    </div>
+  </div>
+</header>
+
+<div class="charla">
+  <div class="cont">
+    <p class="eyebrow">¿Nos escuchaste en la charla?</p>
+    <p class="frase">Un patrón de dos o tres generaciones no se suelta en 45 minutos.</p>
+    <p>Si algo de lo que vimos te movió, este es el espacio para trabajarlo con calma y en profundidad.</p>
+  </div>
+</div>
+
+<section id="programa">
+  <div class="cont">
+    <p class="eyebrow">El programa completo</p>
+    <h2>Un recorrido integral, paso a paso</h2>
+    <p class="lead">El Programa Transformacional no es un taller suelto: es un camino de cuatro etapas. Cada una se apoya en la anterior, y la puerta de entrada es el Taller Básico.</p>
+    <div class="ruta">
+      <a class="etapa destacada" href="#basico"><img src="img/basico-2.jpeg" alt=""><div><p class="n">ETAPA 1 · EMPIEZA AQUÍ</p><h3>Taller Básico</h3><p>9 y 10 de enero</p></div></a>
+      <a class="etapa" href="#avanzado"><img src="img/avanzado-1.jpeg" alt=""><div><p class="n">ETAPA 2</p><h3>Entrenamiento Avanzado</h3><p>Profundizas y pasas a la acción</p></div></a>
+      <a class="etapa" href="#liderazgo"><img src="img/liderazgo-1.jpeg" alt=""><div><p class="n">ETAPA 3</p><h3>Programa de Liderazgo</h3><p>Metas reales, con acompañamiento</p></div></a>
+      <a class="etapa" href="#graduacion"><img src="img/graduacion.jpeg" alt=""><div><p class="n">ETAPA 4</p><h3>Graduación</h3><p>Celebras tu transformación</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="basico" class="fondo-menta">
+  <div class="cont">
+    <div class="bloque">
+      <div class="fotos">
+        <img class="ancha" src="img/basico-3.jpeg" alt="Grupo de participantes en el domo">
+        <img src="img/basico-2.jpeg" alt="Dos participantes se abrazan">
+        <img src="img/basico-4.jpeg" alt="Grupo celebrando al terminar el taller">
+      </div>
+      <div>
+        <span class="etiqueta">ETAPA 1 · EMPIEZA AQUÍ</span>
+        <h2>Taller Básico</h2>
+        <p class="lead">Un fin de semana vivencial para descubrir qué te ha estado limitando. No es una conferencia: lo vives en grupo, guiado por coaches certificados.</p>
+        <p style="margin-top:12px">Trabajas con herramientas como el <b>Mapa del Observador</b>, <b>Ser–Hacer–Tener</b>, la diferencia entre <b>ser víctima o ser responsable</b> y <b>ser fuente</b> en tu vida.</p>
+        <ul class="lista">
+          <li>Conectar con tu propósito de vida.</li>
+          <li>Salir de tu zona de confort.</li>
+          <li>Romper tus creencias limitantes.</li>
+          <li>Mirar tu historia con otros ojos.</li>
+          <li>Vivir con pasión y de manera plena.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="datos">
+      <div class="dato"><b>FECHA</b>Sábado 9 y domingo 10 de enero de 2027 · Arequipa</div>
+      <div class="dato"><b>HORARIO (LOS DOS DÍAS)</b>Registro 9:15 a.m. · Inicio 10:00 a.m. · Cierre 8:30 p.m.</div>
+      <div class="dato"><b>INCLUYE</b>Coaches certificados, materiales, dinámicas del método AROHA y coffee breaks.</div>
+      <div class="dato"><b>ANTES Y DESPUÉS</b>Videos de preparación antes del taller y una sesión de coaching personal gratuita después.</div>
+      <div class="dato"><b>LUGAR</b>Arequipa. La sede del taller suele ser el Colegio de Periodistas; te la confirmamos al inscribirte.</div>
+      <div class="dato"><b>ASISTENCIA</b>Se asiste los dos días completos. Grupo reducido, con cupos limitados.</div>
+    </div>
+    <div class="botones" style="margin-top:24px">
+      <a class="btn btn-oscuro" href="https://wa.me/51989812579?text=Hola%2C%20los%20conoc%C3%AD%20en%20la%20feria%20del%20Colegio%20Sant%C3%ADsimo%20Salvador%20y%20quiero%20informaci%C3%B3n%20del%20Taller%20B%C3%A1sico%20de%20AROHA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Quiero separar mi cupo</a>
+    </div>
+  </div>
+</section>
+
+<section id="avanzado">
+  <div class="cont">
+    <div class="bloque inv">
+      <div class="fotos">
+        <img class="ancha" src="img/avanzado-1.jpeg" alt="Miguel Saco Vertiz conversa con participantes sentados en círculo">
+        <img class="ancha" src="img/avanzado-2.jpeg" alt="Participantes sentados en sillas con los ojos cerrados, en el domo">
+      </div>
+      <div>
+        <span class="etiqueta">ETAPA 2</span>
+        <h2>Entrenamiento Avanzado</h2>
+        <p class="lead">Es el paso siguiente del Básico: tres días intensivos para profundizar lo que descubriste, soltar lo que te frena y llevarlo a la acción en tu día a día.</p>
+        <ul class="lista">
+          <li>Trabajas en minigrupos, con un compañero de proceso y con el feedback honesto y directo del grupo.</li>
+          <li>Terminas formando un equipo, el mismo con el que puedes seguir al Programa de Liderazgo.</li>
+          <li>Almuerzo incluido los tres días.</li>
+          <li>No caduca: puedes llevarlo aunque hayas hecho tu Básico hace años.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="liderazgo" class="fondo-menta">
+  <div class="cont">
+    <div class="bloque">
+      <div class="fotos">
+        <img class="ancha" src="img/liderazgo-1.jpeg" alt="Participantes sentados durante el Taller de Equipo">
+        <img src="img/liderazgo-3.jpeg" alt="Selfie de un grupo de participantes sonriendo">
+        <img src="img/liderazgo-4.jpeg" alt="Participantes trabajando juntos sobre papelotes">
+      </div>
+      <div>
+        <span class="etiqueta">ETAPA 3</span>
+        <h2>Programa de Liderazgo</h2>
+        <p class="lead">Antes de empezar te pones cinco metas concretas en las áreas de tu vida, y te acompañamos a cumplirlas.</p>
+        <div class="areas"><span>Paz interior</span><span>Economía</span><span>Relaciones</span><span>Adaptación y disfrute</span><span>Salud</span></div>
+        <p style="margin-top:18px">Lo recorres en equipo, a lo largo de cuatro talleres:</p>
+        <div class="talleres">
+          <div>Taller de Desafíos</div><div>Taller de Equipo</div><div>Taller de Abundancia</div><div>Noche de Confianza</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="graduacion" class="oscuro">
+  <svg class="koru" viewBox="0 0 100 100" aria-hidden="true"><path d="M56.40 50.00L56.49 50.51L56.53 51.03L56.54 51.57L56.50 52.11L56.42 52.65L56.30 53.20L56.13 53.74L55.91 54.28L55.65 54.81L55.35 55.32L54.99 55.82L54.60 56.30L54.16 56.75L53.68 57.17L53.16 57.56L52.60 57.91L52.01 58.22L51.38 58.49L50.72 58.72L50.04 58.89L49.33 59.02L48.60 59.08L47.86 59.10L47.11 59.05L46.35 58.94L45.59 58.77L44.83 58.54L44.08 58.24L43.35 57.88L42.63 57.46L41.94 56.97L41.28 56.43L40.65 55.82L40.06 55.15L39.52 54.43L39.02 53.66L38.58 52.83L38.20 51.96L37.89 51.05L37.64 50.10L37.47 49.12L37.37 48.11L37.35 47.08L37.41 46.04L37.56 44.98L37.79 43.92L38.11 42.87L38.51 41.83L39.01 40.80L39.59 39.81L40.26 38.84L41.02 37.92L41.86 37.04L42.78 36.22L43.78 35.46L44.85 34.77L46.00 34.15L47.20 33.62L48.47 33.18L49.79 32.83L51.15 32.58L52.55 32.44L53.98 32.40L55.44 32.48L56.90 32.68L58.37 33.00L59.84 33.43L61.29 33.99L62.72 34.68L64.11 35.48L65.45 36.41L66.74 37.45L67.96 38.62L69.11 39.89L70.17 41.28L71.14 42.76L72.00 44.35L72.74 46.02L73.37 47.78L73.86 49.61L74.21 51.50L74.42 53.44L74.47 55.43L74.37 57.45L74.11 59.49L73.68 61.54L73.08 63.58L72.31 65.60L71.37 67.58L70.26 69.52L68.98 71.39L67.53 73.19L65.92 74.90L64.16 76.50L62.24 77.98L60.18 79.33L57.98 80.54L55.66 81.58L53.22 82.46L50.68 83.15L48.06 83.65L45.35 83.95L42.59 84.04L39.78 83.91L36.95 83.55L34.10 82.97L31.27 82.14L28.46 81.09L25.69 79.79L23.00 78.26L20.38 76.49L17.88 74.49L15.50 72.27L13.26 69.82L11.19 67.17L9.30 64.31L7.61 61.27L6.15 58.05L4.92 54.67L3.94 51.14L3.94 51.14L5.78 54.58L7.80 57.74L9.98 60.64L12.29 63.26L14.71 65.61L17.21 67.69L19.77 69.51L22.37 71.07L24.99 72.38L27.60 73.44L30.19 74.28L32.75 74.89L35.26 75.29L37.71 75.49L40.08 75.50L42.37 75.34L44.55 75.01L46.64 74.54L48.62 73.93L50.48 73.20L52.22 72.35L53.84 71.41L55.33 70.39L56.69 69.29L57.93 68.13L59.04 66.92L60.02 65.67L60.88 64.39L61.61 63.09L62.23 61.78L62.72 60.47L63.11 59.17L63.39 57.88L63.57 56.61L63.64 55.37L63.63 54.17L63.53 53.00L63.34 51.88L63.08 50.81L62.75 49.79L62.36 48.82L61.91 47.92L61.40 47.07L60.85 46.29L60.26 45.56L59.63 44.91L58.97 44.31L58.29 43.79L57.59 43.32L56.87 42.93L56.15 42.59L55.42 42.32L54.69 42.11L53.96 41.96L53.24 41.86L52.54 41.82L51.85 41.83L51.18 41.90L50.53 42.01L49.90 42.17L49.31 42.36L48.74 42.60L48.20 42.88L47.70 43.18L47.23 43.52L46.80 43.88L46.40 44.27L46.05 44.68L45.73 45.10L45.45 45.54L45.21 45.99L45.01 46.45L44.84 46.91L44.72 47.37L44.63 47.83L44.58 48.29L44.57 48.75L44.59 49.19L44.64 49.62L44.72 50.04L44.84 50.45L44.98 50.84L45.15 51.20L45.34 51.55L45.55 51.88L45.79 52.18L46.04 52.46L46.31 52.72L46.59 52.95L46.89 53.15L47.19 53.33L47.51 53.48L47.82 53.60L48.14 53.69L48.46 53.76L48.78 53.81L49.10 53.83L49.41 53.82L49.72 53.79L50.02 53.74L50.30 53.66L50.58 53.57L50.84 53.46L51.09 53.32L51.33 53.18L51.55 53.01L51.75 52.83L51.93 52.64L52.10 52.44L52.25 52.24L52.37 52.02L52.48 51.80L52.57 51.57L52.65 51.34L52.70 51.11L52.73 50.88L52.75 50.66L52.74 50.43L52.72 50.21L52.69 50.00Z" fill="#9FE8D6"/></svg>
+  <div class="cont">
+    <div class="bloque inv">
+      <div class="fotos">
+        <img class="ancha" style="height:auto" src="img/graduacion.jpeg" alt="Equipo mostrando sus certificados">
+      </div>
+      <div>
+        <span class="etiqueta" style="background:var(--logo)">ETAPA 4</span>
+        <h2>Graduación</h2>
+        <p class="lead" style="color:#E6F5F0">Cierras el programa celebrando con tu equipo todo lo que lograste. Y varios graduados vuelven después como staff, para acompañar a los nuevos participantes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cont">
+    <p class="eyebrow">Así se viven nuestros talleres</p>
+    <h2>Más de 13 años, cientos de historias</h2>
+    <div class="galeria">
+      <img src="img/galeria-2.jpeg" alt="Dos participantes se abrazan con emoción" loading="lazy">
+      <img src="img/galeria-6.jpeg" alt="Participantes sentados en el piso del domo" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="fondo-menta">
+  <div class="cont">
+    <p class="eyebrow">Quiénes somos</p>
+    <h2>Te acompañan coaches certificados</h2>
+    <p>AROHA es una Escuela de Desarrollo Personal y Liderazgo en Arequipa. La dirigimos Susana Valera y Miguel Saco Vertiz, coaches de vida y transformacionales certificados.</p>
+    <div class="equipo">
+      <div class="persona"><img src="img/susana.jpg" alt="Susana Valera"><div><b>Susana Valera</b><span>Co-directora</span></div></div>
+      <div class="persona"><img src="img/mike.png" alt="Miguel Saco Vertiz"><div><b>Miguel Saco Vertiz</b><span>Co-director</span></div></div>
+    </div>
+    <p class="cita">«Nuestra misión es que cada persona que pasa por nuestros programas logre resultados extraordinarios en su vida.»</p>
+  </div>
+</section>
+
+<section>
+  <div class="cont">
+    <p class="eyebrow">Preguntas frecuentes</p>
+    <h2>Lo que más nos preguntan</h2>
+    <details>
+      <summary>¿Necesito alguna experiencia previa?</summary>
+      <p>No. El Taller Básico es justamente el primer paso. Solo necesitas ganas de mirarte con honestidad.</p>
+    </details>
+    <details>
+      <summary>¿Tengo que llevar todo el programa?</summary>
+      <p>No. Empiezas con el Básico y, si quieres seguir creciendo, continúas con el Avanzado y el Programa de Liderazgo. Cada paso lo decides tú.</p>
+    </details>
+    <details>
+      <summary>¿Puedo asistir solo un día?</summary>
+      <p>No. El Taller Básico es un solo proceso: necesitas estar los dos días completos, desde el inicio hasta el cierre.</p>
+    </details>
+    <details>
+      <summary>¿Cuál es la inversión?</summary>
+      <p>El Taller Básico tiene una inversión de <b>S/550 por persona</b>. Separas tu cupo con <b>S/200</b>. Escríbenos por WhatsApp para coordinar tu inscripción.</p>
+    </details>
+    <details>
+      <summary>¿Está incluido el almuerzo en el Básico?</summary>
+      <p>Incluye coffee breaks. El almuerzo no está incluido: puedes traer el tuyo o consultarnos por la opción de almuerzo al inscribirte.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa después del Básico?</summary>
+      <p>Tienes una sesión de coaching personal gratuita para aterrizar lo que viviste. Y si quieres seguir, el siguiente paso es el Entrenamiento Avanzado.</p>
+    </details>
+  </div>
+</section>
+
+<section class="oscuro cierre">
+  <div class="cont">
+    <p class="eyebrow">Da el primer paso</p>
+    <h2>Escríbenos y te contamos todo</h2>
+    <p class="lead">Este es el momento de darte el permiso de vivir la vida que realmente quieres.</p>
+    <a class="btn btn-claro" href="https://wa.me/51989812579?text=Hola%2C%20los%20conoc%C3%AD%20en%20la%20feria%20del%20Colegio%20Sant%C3%ADsimo%20Salvador%20y%20quiero%20informaci%C3%B3n%20del%20Taller%20B%C3%A1sico%20de%20AROHA." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Escribir por WhatsApp</a>
+    <p class="tel">O llámanos: <a href="tel:+51989812579">989 812 579</a> · <a href="tel:+51964418040">964 418 040</a></p>
+    <div class="redes">
+      <a class="red" href="https://www.instagram.com/arohaperusac" target="_blank" rel="noopener">Instagram</a>
+      <a class="red" href="https://www.facebook.com/arohaperusac" target="_blank" rel="noopener">Facebook</a>
+      <a class="red" href="https://www.tiktok.com/@arohasac" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+</section>
+
+<footer>AROHA · Escuela de Desarrollo Personal y Liderazgo · Arequipa, Perú</footer>
+
+</body>
+</html>
